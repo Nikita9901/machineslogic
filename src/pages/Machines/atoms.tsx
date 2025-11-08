@@ -1,5 +1,4 @@
 import {Box, Button, Checkbox, Input, Typography} from "@mui/material";
-import { DatePicker } from '@mui/x-date-pickers/DatePicker';
 import type {MachineObjectType, MachineType} from "../../types.ts";
 import {useMachines, useMachinesObjects} from "../../hooks/use.tsx";
 import {useEffect, useRef, useState} from "react";

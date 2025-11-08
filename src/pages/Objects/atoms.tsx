@@ -1,6 +1,6 @@
 import {Box, Button, Input, MenuItem, Select, type SelectChangeEvent, Typography} from "@mui/material";
 import type {MachineObjectType} from "../../types.ts";
-import {useMachines, useMachinesObjects} from "../../hooks/use.tsx";
+import {useMachinesObjects} from "../../hooks/use.tsx";
 import {useEffect, useRef, useState} from "react";
 import {debounce} from "lodash";
 
@@ -72,7 +72,6 @@ export const FieldInput = ({field, machineObject, index}: {
 
 export const ObjectCard = ({ machineObject }: { machineObject: MachineObjectType }) => {
     const { deleteMachineObject, updateMachineObject, machineObjects } = useMachinesObjects();
-    const { updateMachine, deleteMachine } = useMachines();
 
     const currentObject = machineObjects.find(obj => obj.id === machineObject.id) || machineObject;
 
